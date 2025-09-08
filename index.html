@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday</title>
+  <link rel="preload" href="audio\Indian 2 - Paara _ Tamil Song.mp3" as="audio" />
+  <link rel="stylesheet" href="assets\style.css">
+</head>
+<body>
+  <!-- emblem + floating hearts -->
+  <div class="center-heart" aria-hidden="true"><div class="heart"></div></div>
+  <div class="float-layer" aria-hidden="true" id="float-layer"></div>
+
+  <div class="container">
+    <header>
+      <h1>Happy Birthday  ✨My Soul❤️</h1>
+      <p class="subtitle">Happy birthday to the one whose eyes shine like the rarest, purest diamond — radiant, captivating, and full of love. Your presence lights up my world, and every glance from you feels like a treasure I hold close to my heart. You’re not just a beautiful soul; you’re a flawless gem that makes life brighter, warmer, and more meaningful. Today, I celebrate you — the sparkle that turns ordinary days into unforgettable memories and the love that makes my heart feel endlessly cherished.</p>
+    </header>
+
+    <main class="card">
+      <p class="wish">
+        Wishing a day filled with laughter, warmth, and the sweetest memories, the kind that glow long after the candles fade.
+        <span class="emph">Here’s to more adventures, gentle mornings, and cozy evenings—today and always.</span>
+      </p>
+
+      <section class="gallery-3d" aria-label="Photo memories in 3D">
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="face front"><img src="images\IMG-20240914-WA0008.jpg" alt="Memory one" /></figure>
+            <div class="face back"><h3>Sunny getaway</h3><p>A bright day that still warms the heart.</p></div>
+          </div>
+        </article>
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="face front"><img src="images\ammu-2.jpg" alt="Memory two" /></figure>
+            <div class="face back"><h3>City lights</h3><p>Late-night laughs under neon skies.</p></div>
+          </div>
+        </article>
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="face front"><img src="images\ammu-3.jpg" alt="Memory three" /></figure>
+            <div class="face back"><h3>Cozy café</h3><p>Warm mugs and warmer company.</p></div>
+          </div>
+        </article>
+         <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="facefront1"><img src="images\IMG-20240914-WA0013.jpg" alt="Memory three" /></figure>
+            <div class="face back"><h3>Cozy café</h3><p>Warm mugs and warmer company.</p></div>
+          </div>
+        </article>
+         <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="face front"><img src="images\IMG-20241124-WA0065.jpg" alt="Memory three" /></figure>
+            <div class="face back"><h3>Cozy café</h3><p>Warm mugs and warmer company.</p></div>
+          </div>
+        </article>
+         <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="facefront1"><img src="images\IMG-20250528-WA0037.jpg" alt="Memory three" /></figure>
+            <div class="face back"><h3>Cozy café</h3><p>Warm mugs and warmer company.</p></div>
+          </div>
+        </article>
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="face front"><img src="images\Snapchat-1617278509.jpg" alt="Memory four" /></figure>
+            <div class="face back"><h3>Little victories</h3><p>Cheering every step together.</p></div>
+          </div>
+        </article>
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="facefront2"><img src="images\IMG-20250528-WA0040.jpg" alt="Memory five" /></figure>
+            <div class="face back"><h3>Road trips</h3><p>Maps, music, and open skies.</p></div>
+          </div>
+        </article>
+        <article class="flip-card tilt" tabindex="0" role="button" aria-label="Open memory details">
+          <div class="flip-inner">
+            <figure class="facefront3"><img src="images\IMG-20250528-WA0050.jpg" alt="Memory six" /></figure>
+            <div class="face back"><h3>Quiet sunsets</h3><p>Where words felt optional.</p></div>
+          </div>
+        </article>
+      </section>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <a class="btn" href="gift.html" style="appearance:none;border:0;border-radius:999px;padding:10px 16px;font-weight:600;background:linear-gradient(90deg,#ff6ba6,#ffa5c6);color:#231322;text-decoration:none;box-shadow:0 8px 16px #ff6ba633;">Open the Gift 🎁</a>
+        <span class="note" style="color:var(--muted); font-size:13px">Tip: Start the song from the dock for the full vibe.</span>
+      </div>
+    </main>
+
+    <footer style="text-align:center; color:var(--muted); font-size:12px; opacity:.9">Made with tiny hearts and big smiles.</footer>
+  </div>
+
+  <!-- Side music dock -->
+  <div class="music-dock" role="region" aria-label="Favorite song player">
+    <div class="music-art" aria-hidden="true"></div>
+    <div class="music-meta">
+      <div class="title">Favorite Song</div>
+      <div class="artist">Press play to begin</div>
+    </div>
+    <button class="icon-btn" id="toggle" aria-label="Play or pause">►</button>
+    <div class="bar" aria-hidden="true"><div class="progress" id="progress"></div></div>
+    <audio id="song" controls style="width:100%; grid-column:1/-1; border-radius:10px; border:1px solid #ffffff22; display:none;"autoplay loop>
+      <source src="audio\Indian 2 Movie song WhatsApp status.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop"></div>
+    <img class="lightbox-img" alt="" />
+    <button class="lightbox-close" aria-label="Close preview">×</button>
+  </div>
+
+  <script>
+    // Floating mini-hearts
+    const layer = document.getElementById('float-layer');
+    const HEARTS = 28;
+    function spawnHeart(){
+      const h = document.createElement('div');
+      h.className='float-heart';
+      const x = Math.random()*100, s = 0.8 + Math.random()*0.9, d = 9 + Math.random()*10;
+      const drift = (Math.random()*60 - 30) + 'px';
+      h.style.left = x + 'vw';
+      h.style.setProperty('--x', x + 'vw');
+      h.style.setProperty('--s', s);
+      h.style.setProperty('--dur', d + 's');
+      h.style.setProperty('--drift', drift);
+      layer.appendChild(h);
+      h.addEventListener('animationend', ()=>{ h.remove(); setTimeout(spawnHeart, Math.random()*2000); });
+    }
+    for(let i=0;i<HEARTS;i++){ setTimeout(spawnHeart, i*220); }
+
+    // Music dock logic (accessible fallback via hidden <audio>)
+    const audio = document.getElementById('song');
+    const toggle = document.getElementById('toggle');
+    const progress = document.getElementById('progress');
+
+    if (audio){
+      // polite warm-up
+      audio.muted = true;
+      audio.play().catch(()=>{}).finally(()=>{ audio.pause(); audio.muted = false; });
+    }
+    function icon(){ toggle.textContent = audio && !audio.paused ? '❚❚' : '►'; }
+    function bar(){ if(!audio || !audio.duration) return; progress.style.width = (audio.currentTime/audio.duration*100)+'%'; }
+    toggle.addEventListener('click', ()=>{ if(!audio) return; if(audio.paused){ audio.play().catch(()=>{});} else { audio.pause(); } icon(); });
+    audio?.addEventListener('timeupdate', bar);
+    audio?.addEventListener('play', icon);
+    audio?.addEventListener('pause', icon);
+    audio?.addEventListener('ended', icon);
+    document.querySelector('.bar').addEventListener('click', (e)=>{
+      if(!audio || !audio.duration) return;
+      const r = e.currentTarget.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - r.left)/r.width)*audio.duration;
+    });
+
+    // Flip on click / keyboard
+    document.querySelectorAll('.flip-card').forEach(card=>{
+      card.addEventListener('click', ()=> card.classList.toggle('flipped'));
+      card.addEventListener('keydown', e=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); card.classList.toggle('flipped'); }});
+    });
+
+    // Lightweight parallax tilt
+    document.querySelectorAll('.tilt').forEach(card=>{
+      const inner = card.querySelector('.flip-inner');
+      let rect;
+      card.addEventListener('mousemove', (e)=>{
+        rect = rect || card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - .5;
+        const y = (e.clientY - rect.top) / rect.height - .5;
+        const base = card.classList.contains('flipped') ? 'rotateY(180deg)' : '';
+        inner.style.transform = base + ` rotateX(${(-y*8).toFixed(2)}deg) rotateY(${(x*10).toFixed(2)}deg)`;
+      });
+      card.addEventListener('mouseleave', ()=>{
+        const base = card.classList.contains('flipped') ? 'rotateY(180deg)' : 'none';
+        inner.style.transform = base;
+        rect = null;
+      });
+    });
+
+    // Lightbox
+    const lb = document.getElementById('lightbox');
+    const lbImg = lb.querySelector('.lightbox-img');
+    function openLB(src, alt=''){ lbImg.src=src; lbImg.alt=alt; lb.classList.add('show'); lb.setAttribute('aria-hidden','false'); }
+    function closeLB(){ lb.classList.remove('show'); lb.setAttribute('aria-hidden','true'); lbImg.src=''; }
+    lb.querySelector('.lightbox-backdrop').addEventListener('click', closeLB);
+    lb.querySelector('.lightbox-close').addEventListener('click', closeLB);
+    window.addEventListener('keydown', e=>{ if(e.key==='Escape') closeLB(); });
+
+    document.querySelectorAll('.flip-card .front img ').forEach(img=>{
+      img.style.cursor='zoom-in';
+      img.addEventListener('click', e=>{
+        e.stopPropagation();
+        openLB(img.src, img.alt || 'Photo');
+      });
+    });
+    // Lightbox for specific image inside .face.front1 only
+document.querySelectorAll('.flip-card .facefront1 img').forEach(img => {
+  img.style.cursor = 'zoom-in';
+  img.addEventListener('click', e => {
+    e.stopPropagation();
+    openLB(img.src, img.alt || 'Photo');
+  });
+});
+document.querySelectorAll('.flip-card .facefront2 img').forEach(img => {
+  img.style.cursor = 'zoom-in';
+  img.addEventListener('click', e => {
+    e.stopPropagation();
+    openLB(img.src, img.alt || 'Photo');
+  });
+});
+document.querySelectorAll('.flip-card .facefront3 img').forEach(img => {
+  img.style.cursor = 'zoom-in';
+  img.addEventListener('click', e => {
+    e.stopPropagation();
+    openLB(img.src, img.alt || 'Photo');
+  });
+});
+
+
+  </script>
+</body>
+</html>
